@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anil Prajapati • Embedded Linux &amp; Android Automotive</title>
+<meta name="description" content="Senior software engineer working on Linux drivers, ARM board bring-up and Android Automotive displays. Explore C projects, test results and debugging case studies.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header><div class="wrap">
+<a href="#top" class="brand"><img src="mark.svg" width="36" height="36" alt="">Anil Prajapati</a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#contact">Contact</a></nav>
+<button id="theme" aria-label="Switch to light mode" title="Change theme">☼</button>
+</div></header>
+<main id="top">
+<div class="hero wrap">
+<div class="intro">
+<div class="eyebrow"><i></i> Senior Software Engineer</div>
+<h1>Anil Prajapati<span>.</span></h1>
+<div class="role">Embedded Linux &amp; Android Automotive</div>
+<p>For 10+ years, I’ve worked where software meets hardware. I bring up ARM boards, write Linux drivers and trace display issues from Android to the panel.</p>
+<div class="actions"><a class="primary" href="#projects">View projects <span>↓</span></a><a class="secondary" href="Anil-Prajapati-Resume.pdf" download>Download résumé <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div>
+</div>
+<figure id="stack">
+<svg viewBox="0 0 530 400" role="img" aria-label="Exploded view of an automotive platform showing Android, Linux and hardware layers">
+<defs>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="currentColor" opacity=".23"/></pattern>
+<radialGradient id="aura"><stop stop-color="#26e3c0" stop-opacity=".17"/><stop offset="1" stop-color="#26e3c0" stop-opacity="0"/></radialGradient>
+<linearGradient id="die" x1=".1" y1="0" x2="1" y2="1"><stop stop-color="#2d695f"/><stop offset=".5" stop-color="#123e41"/><stop offset="1" stop-color="#092528"/></linearGradient>
+<linearGradient id="board"><stop stop-color="#113541"/><stop offset=".65" stop-color="#0c2635"/><stop offset="1" stop-color="#174553"/></linearGradient>
+</defs>
+<ellipse cx="267" cy="198" rx="264" ry="199" fill="url(#aura)"/>
+<rect width="530" height="400" fill="url(#dots)"/>
+<g id="drawing"></g>
+</svg>
+<figcaption>
+<div class="switches" role="group" aria-label="Explore the platform layers"><button aria-pressed="true">Android</button><button aria-pressed="false">Linux</button><button aria-pressed="false">Hardware</button></div>
+<div id="layer" aria-live="polite">SurfaceFlinger → Hardware Composer</div>
+</figcaption>
+</figure>
+</div>
+<section id="projects" class="wrap">
+<div class="eyebrow">01 / Selected work</div><h2>Engineering projects</h2>
+<div class="grid">
+<article><div class="line"><svg viewBox="0 0 36 36"><rect x="8" y="8" width="20" height="20" rx="3"/><path d="M13 3v5m5-5v5m5-5v5M13 28v5m5-5v5m5-5v5M3 13h5m-5 5h5m-5 5h5m20-10h5m-5 5h5m-5 5h5"/><path d="M13 13h10v10H13z"/></svg><small>C / Yocto</small></div>
+<h3><a href="https://github.com/nilprajapati97/linux-driver-lab">Linux Driver Lab ↗</a></h3>
+<p>A character device, an I²C thermometer and a GPIO interrupt counter. Test conversion and boundary cases before connecting a board.</p>
+<a class="more" href="https://github.com/nilprajapati97/linux-driver-lab/blob/main/check.c">Inspect the tests →</a></article>
+<article><div class="line"><svg viewBox="0 0 36 36"><rect x="3" y="5" width="30" height="22" rx="3"/><path d="M12 32h12m-6-5v5M6 17h6l3-6 5 11 3-5h7"/></svg><small>DRM/KMS / C</small></div>
+<h3><a href="https://github.com/nilprajapati97/automotive-display-stack">Automotive Display Stack ↗</a></h3>
+<p>Reproduce a composition count error, measure frame intervals and query Linux display connectors without changing the active mode.</p>
+<a class="more" href="https://github.com/nilprajapati97/automotive-display-stack/blob/main/composition.c">Read the reproducer →</a></article>
+<article><div class="line"><svg viewBox="0 0 36 36"><path d="M3 7h28M3 13h14M3 19h10M3 25h9"/><circle cx="23" cy="21" r="7"/><path d="m28 26 6 6"/></svg><small>Python / binutils</small></div>
+<h3><a href="https://github.com/nilprajapati97/kernel-debugging-lab">Kernel Debugging Lab ↗</a></h3>
+<p>Find the first point where two traces diverge. Investigate deferred probes, slow wake-ups and symbol resolution with synthetic data.</p>
+<a class="more" href="https://github.com/nilprajapati97/kernel-debugging-lab/blob/main/trace.py">Explore the comparator →</a></article>
+</div>
+</section>
+<section id="experience" class="wrap split">
+<div><div class="eyebrow">02 / Experience</div><h2>From board bring-up<br>to first frame</h2><a class="more" href="Anil-Prajapati-Resume.pdf">Open résumé (PDF) ↗</a></div>
+<div class="areas">
+<h3>Board support &amp; device drivers</h3><p>I integrate ARM platforms with Yocto, BitBake and device tree. When a peripheral fails to probe, I follow its dependencies through clocks, GPIO and the bus transaction.</p>
+<h3>Automotive graphics</h3><p>I trace layer changes across SurfaceFlinger, the Composer HAL and DRM/KMS. On the hardware side, I follow the signal through MIPI DSI, the GMSL link and the panel.</p>
+<h3>Integration &amp; validation</h3><p>I correlate ADB and kernel logs during user switching, guest restarts and suspend or resume. I use targeted regression tests and VTS to check changes across virtualized platforms.</p>
+</div></section>
+<section id="cases" class="wrap">
+<div class="eyebrow">03 / Case studies</div><h2>What changed in the trace?</h2>
+<p>Explore three investigations with synthetic inputs. The timings are illustrative.</p>
+<div class="split cases">
+<div role="group" aria-label="Choose investigation" id="choices"><button aria-pressed="true">01 &nbsp; Late frame <span>→</span></button><button aria-pressed="false">02 &nbsp; Unexpected layers <span>→</span></button><button aria-pressed="false">03 &nbsp; Slow resume <span>→</span></button></div>
+<div class="result" aria-live="polite"><h3 id="finding"></h3><div id="chart"></div><p id="explain"></p><a class="more" id="source">Reproduce on GitHub ↗</a></div>
+</div>
+</section>
+<section class="wrap split" id="writing">
+<div><div class="eyebrow">04 / Technical writing</div><h2>Engineering notes</h2></div>
+<div class="links">
+<a href="https://github.com/nilprajapati97/embedded-linux-handbook/blob/main/04-device-drivers/06_I2C_Driver/00_I2C_Protocol/03_Failure_During_Probe.md">Why an I²C driver fails during probe <span>↗</span></a>
+<a href="https://github.com/nilprajapati97/silicon-decoded/blob/main/01-single-threaded-cpu/Architecture/04_Decoder.md">Inside an instruction decoder <span>↗</span></a>
+<a href="https://github.com/nilprajapati97/byte-lab/blob/main/01-c-programming/CodeOptimization/README.md">Bit operations and optimization in C <span>↗</span></a>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<div><div class="eyebrow">05 / Contact</div><h2>Let’s talk systems.</h2><p>For engineering discussions, open a public issue in the relevant project.</p></div>
+<a class="primary" href="https://github.com/nilprajapati97">@nilprajapati97 ↗</a>
+</div></footer>
+</body></html>
